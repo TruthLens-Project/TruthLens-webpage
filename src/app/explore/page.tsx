@@ -71,15 +71,15 @@ export default function ExplorePage() {
   return (
     <>
       {/* Header Navigation */}
-      <header className="sticky top-0 z-50 bg-surface-dark border-b border-slate-800 shadow-sm">
+      <header className="sticky top-0 z-50 bg-surface-dark border-b border-purple-900/30 shadow-sm">
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-8">
               <Link href="/" className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded bg-primary flex items-center justify-center text-white">
+                <div className="w-8 h-8 rounded bg-gradient-to-br from-violet-600 to-purple-600 flex items-center justify-center text-white">
                   <span className="material-icons text-xl">policy</span>
                 </div>
-                <span className="text-xl font-bold tracking-tight text-white">Truth<span className="text-primary">Lens</span></span>
+                <span className="text-xl font-bold tracking-tight text-white">Truth<span className="text-violet-400">Lens</span></span>
               </Link>
               <nav className="hidden md:flex items-center gap-1">
                 <a className="px-3 py-2 text-sm font-medium rounded-lg text-slate-300 hover:bg-surface-lighter transition-colors" href="#">Politics</a>
@@ -94,11 +94,11 @@ export default function ExplorePage() {
                 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                   <span className="material-icons text-slate-400 text-lg">search</span>
                 </div>
-                <input className="block w-full pl-10 pr-3 py-2 border border-slate-700 rounded-lg leading-5 bg-surface-lighter placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary sm:text-sm text-white transition-colors" placeholder="Search claims, articles, or topics..." type="text" />
+                <input className="block w-full pl-10 pr-3 py-2 border border-purple-800/40 rounded-lg leading-5 bg-surface-lighter placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-violet-500 focus:border-violet-500 sm:text-sm text-white transition-colors" placeholder="Search claims, articles, or topics..." type="text" />
               </div>
               <button className="flex items-center gap-2 p-1 rounded-full text-slate-400 hover:text-white transition-colors">
-                <div className="h-8 w-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30">
-                  <span className="material-icons text-primary text-sm">person</span>
+                <div className="h-8 w-8 rounded-full bg-violet-500/20 flex items-center justify-center border border-violet-500/30">
+                  <span className="material-icons text-violet-400 text-sm">person</span>
                 </div>
               </button>
             </div>
@@ -109,14 +109,14 @@ export default function ExplorePage() {
       {/* Main Content Layout */}
       <div className="flex flex-1 max-w-screen-2xl mx-auto w-full">
         {/* Sidebar Filters */}
-        <aside className="w-72 hidden lg:flex flex-col border-r border-slate-800 bg-surface-dark shrink-0 h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto">
+        <aside className="w-72 hidden lg:flex flex-col border-r border-purple-900/30 bg-surface-dark shrink-0 h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto">
           <div className="p-6 space-y-8 flex-1">
             <div className="flex items-center justify-between">
               <h3 className="font-semibold text-white flex items-center gap-2">
-                <span className="material-icons text-lg text-primary">filter_list</span>
+                <span className="material-icons text-lg text-violet-400">filter_list</span>
                 Filters
               </h3>
-              <button className="text-xs font-medium text-primary hover:text-blue-400">Reset All</button>
+              <button className="text-xs font-medium text-violet-400 hover:text-violet-300">Reset All</button>
             </div>
 
             {/* Veracity Section */}
@@ -124,34 +124,34 @@ export default function ExplorePage() {
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Veracity Rating</h4>
               <div className="space-y-2">
                 <label className="flex items-center gap-3 cursor-pointer group">
-                  <input className="rounded border-slate-600 text-green-500 focus:ring-green-500 bg-surface-lighter" type="checkbox" />
+                  <input className="rounded border-purple-700 text-green-500 focus:ring-green-500 bg-surface-lighter" type="checkbox" />
                   <span className="text-sm text-slate-300 group-hover:text-white transition-colors">True</span>
                   <span className="ml-auto text-xs text-slate-500 bg-surface-lighter px-2 py-0.5 rounded-full">124</span>
                 </label>
                 <label className="flex items-center gap-3 cursor-pointer group">
-                  <input defaultChecked className="rounded border-slate-600 text-red-500 focus:ring-red-500 bg-surface-lighter" type="checkbox" />
+                  <input defaultChecked className="rounded border-purple-700 text-red-500 focus:ring-red-500 bg-surface-lighter" type="checkbox" />
                   <span className="text-sm text-slate-300 group-hover:text-white transition-colors">False</span>
                   <span className="ml-auto text-xs text-slate-500 bg-surface-lighter px-2 py-0.5 rounded-full">856</span>
                 </label>
                 <label className="flex items-center gap-3 cursor-pointer group">
-                  <input className="rounded border-slate-600 text-orange-500 focus:ring-orange-500 bg-surface-lighter" type="checkbox" />
+                  <input className="rounded border-purple-700 text-orange-500 focus:ring-orange-500 bg-surface-lighter" type="checkbox" />
                   <span className="text-sm text-slate-300 group-hover:text-white transition-colors">Misleading/Mixed</span>
                   <span className="ml-auto text-xs text-slate-500 bg-surface-lighter px-2 py-0.5 rounded-full">430</span>
                 </label>
                 <label className="flex items-center gap-3 cursor-pointer group">
-                  <input className="rounded border-slate-600 text-purple-500 focus:ring-purple-500 bg-surface-lighter" type="checkbox" />
+                  <input className="rounded border-purple-700 text-purple-500 focus:ring-purple-500 bg-surface-lighter" type="checkbox" />
                   <span className="text-sm text-slate-300 group-hover:text-white transition-colors">Satire</span>
                   <span className="ml-auto text-xs text-slate-500 bg-surface-lighter px-2 py-0.5 rounded-full">89</span>
                 </label>
               </div>
             </div>
 
-            <div className="h-px bg-slate-800"></div>
+            <div className="h-px bg-purple-800/30"></div>
 
             {/* Region Section */}
             <div className="space-y-3">
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Region</h4>
-              <select className="w-full bg-surface-lighter border border-slate-700 text-white text-sm rounded-lg focus:ring-primary focus:border-primary block p-2.5">
+              <select className="w-full bg-surface-lighter border border-purple-800/40 text-white text-sm rounded-lg focus:ring-violet-500 focus:border-violet-500 block p-2.5">
                 <option>Global</option>
                 <option value="NA">North America</option>
                 <option value="EU">Europe</option>
@@ -167,11 +167,11 @@ export default function ExplorePage() {
               <div className="grid grid-cols-2 gap-2">
                 <div>
                   <label className="block mb-1 text-xs text-slate-500">From</label>
-                  <input className="bg-surface-lighter border border-slate-700 text-white text-xs rounded-lg focus:ring-primary focus:border-primary block w-full p-2" type="date" />
+                  <input className="bg-surface-lighter border border-purple-800/40 text-white text-xs rounded-lg focus:ring-violet-500 focus:border-violet-500 block w-full p-2" type="date" />
                 </div>
                 <div>
                   <label className="block mb-1 text-xs text-slate-500">To</label>
-                  <input className="bg-surface-lighter border border-slate-700 text-white text-xs rounded-lg focus:ring-primary focus:border-primary block w-full p-2" type="date" />
+                  <input className="bg-surface-lighter border border-purple-800/40 text-white text-xs rounded-lg focus:ring-violet-500 focus:border-violet-500 block w-full p-2" type="date" />
                 </div>
               </div>
             </div>
@@ -180,17 +180,17 @@ export default function ExplorePage() {
             <div className="space-y-3">
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Specific Topics</h4>
               <div className="flex flex-wrap gap-2">
-                <button className="px-3 py-1 text-xs font-medium rounded-full bg-primary/20 text-primary border border-primary/30 hover:bg-primary hover:text-white transition-all">Climate</button>
-                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-slate-700 hover:border-slate-500 hover:text-white transition-all">Election 2024</button>
-                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-slate-700 hover:border-slate-500 hover:text-white transition-all">AI Safety</button>
-                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-slate-700 hover:border-slate-500 hover:text-white transition-all">Crypto</button>
+                <button className="px-3 py-1 text-xs font-medium rounded-full bg-violet-500/20 text-violet-400 border border-violet-500/30 hover:bg-violet-500 hover:text-white transition-all">Climate</button>
+                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-purple-800/40 hover:border-violet-500/30 hover:text-white transition-all">Election 2024</button>
+                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-purple-800/40 hover:border-violet-500/30 hover:text-white transition-all">AI Safety</button>
+                <button className="px-3 py-1 text-xs font-medium rounded-full bg-surface-lighter text-slate-400 border border-purple-800/40 hover:border-violet-500/30 hover:text-white transition-all">Crypto</button>
               </div>
             </div>
           </div>
 
           {/* Sticky Apply Button */}
-          <div className="p-6 border-t border-slate-800 sticky bottom-0 bg-surface-dark">
-            <button className="w-full bg-primary hover:bg-blue-600 text-white font-medium py-2.5 px-4 rounded-lg shadow-lg shadow-blue-500/20 transition-all flex items-center justify-center gap-2">
+          <div className="p-6 border-t border-purple-900/30 sticky bottom-0 bg-surface-dark">
+            <button className="w-full bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white font-medium py-2.5 px-4 rounded-lg shadow-lg shadow-violet-500/20 transition-all flex items-center justify-center gap-2">
               Apply Filters
             </button>
           </div>
@@ -205,7 +205,7 @@ export default function ExplorePage() {
             </div>
             <div className="flex items-center gap-3">
               <span className="text-sm text-slate-400 whitespace-nowrap">Sort by:</span>
-              <select className="bg-surface-dark border border-slate-700 text-white text-sm rounded-lg focus:ring-primary focus:border-primary block w-40 p-2.5">
+              <select className="bg-surface-dark border border-purple-800/40 text-white text-sm rounded-lg focus:ring-violet-500 focus:border-violet-500 block w-40 p-2.5">
                 <option>Newest First</option>
                 <option>Oldest First</option>
                 <option>Most Viewed</option>
@@ -221,18 +221,18 @@ export default function ExplorePage() {
               False
               <button className="hover:text-white"><span className="material-icons text-sm">close</span></button>
             </div>
-            <div className="flex items-center gap-1 pl-2 pr-1 py-1 rounded bg-slate-700/30 border border-slate-600 text-slate-300 text-xs font-medium">
+            <div className="flex items-center gap-1 pl-2 pr-1 py-1 rounded bg-purple-800/30 border border-purple-700/40 text-slate-300 text-xs font-medium">
               Topic: Politics
               <button className="hover:text-white"><span className="material-icons text-sm">close</span></button>
             </div>
-            <button className="text-xs text-primary hover:underline ml-2">Clear all</button>
+            <button className="text-xs text-violet-400 hover:underline ml-2">Clear all</button>
           </div>
 
           {/* Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {cards.map((card, i) => (
               <Link href="/verify" key={i}>
-                <article className="bg-surface-dark rounded-xl border border-slate-800 overflow-hidden hover:shadow-xl hover:shadow-black/40 transition-all duration-300 group flex flex-col h-full">
+                <article className="glass-card rounded-xl overflow-hidden hover:shadow-xl hover:shadow-purple-900/40 transition-all duration-300 group flex flex-col h-full">
                   <div className="relative h-48 overflow-hidden">
                     <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt={card.title} src={card.image} />
                     <div className="absolute top-3 right-3">
@@ -246,11 +246,11 @@ export default function ExplorePage() {
                     </div>
                   </div>
                   <div className="p-5 flex flex-col flex-1">
-                    <h3 className="text-lg font-bold text-white leading-tight mb-2 group-hover:text-primary transition-colors">
+                    <h3 className="text-lg font-bold text-white leading-tight mb-2 group-hover:text-violet-400 transition-colors">
                       {card.title}
                     </h3>
                     <p className="text-sm text-slate-400 mb-4 line-clamp-2">{card.desc}</p>
-                    <div className="mt-auto pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+                    <div className="mt-auto pt-4 border-t border-purple-800/20 flex items-center justify-between text-xs text-slate-400">
                       <span className="flex items-center gap-1">
                         <span className="material-icons text-[14px]">verified_user</span> Truth Lens
                       </span>
@@ -265,15 +265,15 @@ export default function ExplorePage() {
           {/* Pagination */}
           <div className="mt-12 flex items-center justify-center">
             <nav className="flex items-center gap-2">
-              <button className="p-2 rounded-lg border border-slate-700 bg-surface-dark text-slate-500 hover:text-white transition-colors">
+              <button className="p-2 rounded-lg border border-purple-800/40 bg-surface-dark text-slate-500 hover:text-white transition-colors">
                 <span className="material-icons text-lg">chevron_left</span>
               </button>
-              <button className="px-4 py-2 rounded-lg border border-primary bg-primary text-white text-sm font-medium">1</button>
-              <button className="px-4 py-2 rounded-lg border border-slate-700 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">2</button>
-              <button className="px-4 py-2 rounded-lg border border-slate-700 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">3</button>
+              <button className="px-4 py-2 rounded-lg border border-violet-500 bg-violet-600 text-white text-sm font-medium">1</button>
+              <button className="px-4 py-2 rounded-lg border border-purple-800/40 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">2</button>
+              <button className="px-4 py-2 rounded-lg border border-purple-800/40 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">3</button>
               <span className="text-slate-600 px-2">...</span>
-              <button className="px-4 py-2 rounded-lg border border-slate-700 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">12</button>
-              <button className="p-2 rounded-lg border border-slate-700 bg-surface-dark text-slate-500 hover:text-white transition-colors">
+              <button className="px-4 py-2 rounded-lg border border-purple-800/40 bg-surface-dark text-slate-300 text-sm font-medium hover:bg-surface-lighter transition-colors">12</button>
+              <button className="p-2 rounded-lg border border-purple-800/40 bg-surface-dark text-slate-500 hover:text-white transition-colors">
                 <span className="material-icons text-lg">chevron_right</span>
               </button>
             </nav>

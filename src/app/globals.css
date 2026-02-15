@@ -1,18 +1,20 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #137fec;
-  --color-primary-dark: #0b63c1;
+  --color-primary: #7c3aed;
+  --color-primary-dark: #6d28d9;
   --color-background-light: #f6f7f8;
-  --color-background-dark: #101922;
-  --color-surface-dark: #182430;
-  --color-surface-darker: #141f29;
-  --color-surface-lighter: #1c2836;
-  --color-card-dark: #182430;
-  --color-card-dark-lighter: #202e3b;
+  --color-background-dark: #0f0a1a;
+  --color-surface-dark: #1a1029;
+  --color-surface-darker: #150d22;
+  --color-surface-lighter: #231536;
+  --color-card-dark: #1a1029;
+  --color-card-dark-lighter: #2a1a3e;
   --color-success: #10b981;
   --color-danger: #ef4444;
   --color-warning: #f59e0b;
+  --color-accent-pink: #ec4899;
+  --color-accent-amber: #f59e0b;
   --font-display: "Inter", sans-serif;
 }
 
@@ -21,14 +23,14 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #101922;
+  background: #0f0a1a;
 }
 ::-webkit-scrollbar-thumb {
-  background: #2d3e50;
+  background: #3b1f5c;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #3b5066;
+  background: #5b2d8e;
 }
 
 .gradient-text {
@@ -38,12 +40,12 @@
 }
 
 .glow-effect {
-  box-shadow: 0 0 40px -10px rgba(19, 127, 236, 0.2);
+  box-shadow: 0 0 40px -10px rgba(124, 58, 237, 0.25);
 }
 
 .search-glow:focus-within {
-  box-shadow: 0 0 0 4px rgba(19, 127, 236, 0.15),
-    0 0 30px rgba(19, 127, 236, 0.1);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.15),
+    0 0 30px rgba(124, 58, 237, 0.1);
 }
 
 /* Radial Gauge Animation */
@@ -54,7 +56,7 @@
 }
 
 body {
-  background: #101922;
+  background: #0f0a1a;
   color: #e2e8f0;
   font-family: "Inter", sans-serif;
 }
@@ -74,4 +76,26 @@ body {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(26, 16, 41, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(124, 58, 237, 0.15);
+}
+
+/* Amber CTA button */
+.btn-cta {
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+.btn-cta:hover {
+  background: linear-gradient(135deg, #d97706, #ea580c);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+  transform: translateY(-1px);
 }
