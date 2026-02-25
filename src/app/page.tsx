@@ -21,8 +21,9 @@ export default function Home() {
             </div>
             <div className="flex items-center space-x-4">
               <Link className="hidden sm:block text-sm font-medium text-slate-300 hover:text-white transition-colors" href="/auth">Log in</Link>
-              <Link className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all shadow-lg shadow-violet-500/20 hover:shadow-violet-500/30" href="/auth?mode=signup">
-                Get Started
+              <Link className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all shadow-lg shadow-violet-500/20 hover:shadow-violet-500/30 flex items-center gap-2" href="/download-extension">
+                <span className="material-icons text-[18px]">extension</span>
+                Add to Chrome
               </Link>
             </div>
           </div>
@@ -44,43 +45,44 @@ export default function Home() {
             <span className="flex h-2 w-2 rounded-full bg-violet-500 relative">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-violet-500 opacity-75"></span>
             </span>
-            <span className="text-xs font-medium text-slate-300 tracking-wide uppercase">Live Verification Engine v2.0</span>
+            <span className="text-xs font-medium text-slate-300 tracking-wide uppercase">TruthLens Browser Extension</span>
           </div>
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
-            Verify the World&apos;s <br />
+            Verify the Web, <br />
             <span className="bg-gradient-to-r from-pink-500 via-violet-400 to-purple-400 gradient-text text-transparent">
-              Information
+              As You Browse
             </span>
           </h1>
 
           <p className="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
-            The standard for digital truth. Instantly verify articles, statements, and media with enterprise-grade accuracy powered by neural analysis.
+            The standard for digital truth. Instantly verify articles, statements, and media directly in your browser with our AI-powered extension.
           </p>
 
-          {/* Search Component */}
-          <div className="max-w-2xl mx-auto relative group mb-6">
-            <div className="absolute -inset-1 bg-gradient-to-r from-pink-500 to-violet-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-            <div className="relative bg-surface-dark p-2 rounded-xl border border-purple-800/40 shadow-2xl search-glow flex items-center transition-all">
-              <span className="material-icons text-slate-400 pl-3">link</span>
-              <input
-                className="w-full bg-transparent border-0 focus:ring-0 focus:outline-none text-white placeholder-slate-500 h-12 text-lg px-3"
-                placeholder="Paste a link or statement to verify..."
-                type="text"
-              />
-              <Link href="/verify" className="btn-cta px-6 py-2.5 rounded-lg font-medium flex items-center gap-2 whitespace-nowrap">
-                <span className="material-icons text-sm">auto_awesome</span>
-                Analyze
-              </Link>
-            </div>
+          {/* Download Extension CTAs */}
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mb-8">
+            <Link
+              href="/download-extension"
+              className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white px-8 py-4 rounded-xl font-medium text-center flex items-center justify-center gap-3 text-lg shadow-lg shadow-violet-500/25 hover:shadow-violet-500/40 transition-all hover:-translate-y-1"
+            >
+              <span className="material-icons">extension</span>
+              Add to Chrome — It&apos;s Free
+            </Link>
+            <Link
+              href="#how-it-works"
+              className="bg-surface-dark border border-purple-800/50 hover:border-violet-500/50 text-white px-8 py-4 rounded-xl font-medium transition-all text-center flex items-center justify-center gap-2 text-lg hover:bg-surface-darker"
+            >
+              See How It Works
+            </Link>
           </div>
 
-          {/* Quick example chips */}
-          <div className="flex flex-wrap justify-center gap-2 mb-14">
-            <span className="text-xs text-slate-500">Try:</span>
-            <button className="px-3 py-1 rounded-full text-xs text-slate-400 bg-surface-dark border border-purple-800/30 hover:border-violet-500/30 hover:text-violet-400 transition-all">&quot;Vaccine 98% effective&quot;</button>
-            <button className="px-3 py-1 rounded-full text-xs text-slate-400 bg-surface-dark border border-purple-800/30 hover:border-violet-500/30 hover:text-violet-400 transition-all">news-source.com/article</button>
-            <button className="px-3 py-1 rounded-full text-xs text-slate-400 bg-surface-dark border border-purple-800/30 hover:border-violet-500/30 hover:text-violet-400 transition-all">&quot;AI is sentient&quot;</button>
+          <div className="flex items-center justify-center gap-2 mb-14 text-sm text-slate-400">
+            <div className="flex items-center">
+              {[...Array(5)].map((_, i) => (
+                <span key={i} className="material-icons text-amber-400 text-sm">star</span>
+              ))}
+            </div>
+            <span>5.0 rating from 10k+ users</span>
           </div>
 
           {/* Trust Badges */}
@@ -227,10 +229,10 @@ export default function Home() {
             <div className="relative z-10 flex flex-col items-center text-center group">
               <div className="w-28 h-28 bg-surface-dark rounded-2xl border border-purple-800/40 flex flex-col items-center justify-center mb-6 shadow-lg group-hover:border-violet-500/50 transition-colors duration-300 relative">
                 <span className="absolute -top-3 -right-3 w-7 h-7 bg-gradient-to-r from-violet-600 to-purple-600 rounded-lg flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-violet-500/30">1</span>
-                <span className="material-icons text-4xl text-violet-400">content_paste</span>
+                <span className="material-icons text-4xl text-violet-400">extension</span>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">Input Source</h3>
-              <p className="text-slate-400 text-sm leading-relaxed px-4">Paste a URL, tweet link, or copy a paragraph of text directly into the analyzer. We accept any format.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">Install Extension</h3>
+              <p className="text-slate-400 text-sm leading-relaxed px-4">Add Truth Lens to your browser in one click. It works silently in the background on Chrome, Firefox, and Edge.</p>
             </div>
 
             {/* Step 2 */}
@@ -239,8 +241,8 @@ export default function Home() {
                 <span className="absolute -top-3 -right-3 w-7 h-7 bg-gradient-to-r from-violet-600 to-purple-600 rounded-lg flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-violet-500/30">2</span>
                 <span className="material-icons text-4xl text-violet-400 animate-pulse">radar</span>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">AI Cross-Reference</h3>
-              <p className="text-slate-400 text-sm leading-relaxed px-4">Our engine scans thousands of trusted global sources, scientific journals, and factual databases in milliseconds.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">Browse Normally</h3>
+              <p className="text-slate-400 text-sm leading-relaxed px-4">Read articles and social media as usual. Our engine automatically scans highlighted claims against trusted databases.</p>
             </div>
 
             {/* Step 3 */}
@@ -249,8 +251,8 @@ export default function Home() {
                 <span className="absolute -top-3 -right-3 w-7 h-7 bg-gradient-to-r from-violet-600 to-purple-600 rounded-lg flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-violet-500/30">3</span>
                 <span className="material-icons text-4xl text-violet-400">verified_user</span>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">Detailed Verdict</h3>
-              <p className="text-slate-400 text-sm leading-relaxed px-4">Receive a comprehensive Truth Score with context report, bias analysis, and source citations you can trust.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">See Instant Verdicts</h3>
+              <p className="text-slate-400 text-sm leading-relaxed px-4">Get inline context warnings and a comprehensive Truth Score right where the claim appears on the page.</p>
             </div>
           </div>
         </div>
@@ -498,11 +500,11 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link
-              href="/auth?mode=signup"
-              className="btn-cta px-8 py-4 rounded-xl font-medium text-center flex items-center justify-center gap-2 text-lg"
+              href="/download-extension"
+              className="btn-cta px-8 py-4 rounded-xl font-medium text-center flex items-center justify-center gap-2 text-lg shadow-lg shadow-violet-500/25 hover:shadow-violet-500/40 transition-all hover:-translate-y-1"
             >
-              Get Started Free
-              <span className="material-icons">arrow_forward</span>
+              <span className="material-icons">extension</span>
+              Add to Chrome
             </Link>
             <Link
               href="/explore"
