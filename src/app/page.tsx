@@ -21,7 +21,7 @@ export default function Home() {
             </div>
             <div className="flex items-center space-x-4">
               <Link className="hidden sm:block text-sm font-medium text-slate-300 hover:text-white transition-colors" href="/auth">Log in</Link>
-              <Link className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all shadow-lg shadow-violet-500/20 hover:shadow-violet-500/30 flex items-center gap-2" href="/download-extension">
+              <Link className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all shadow-lg shadow-violet-500/20 hover:shadow-violet-500/30 flex items-center gap-2" href="https://github.com/TruthLens-Project/TruthLens-Extention">
                 <span className="material-icons text-[18px]">extension</span>
                 Add to Chrome
               </Link>
@@ -62,7 +62,7 @@ export default function Home() {
           {/* Download Extension CTAs */}
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-8">
             <Link
-              href="/download-extension"
+              href="https://github.com/TruthLens-Project/TruthLens-Extention"
               className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white px-8 py-4 rounded-xl font-medium text-center flex items-center justify-center gap-3 text-lg shadow-lg shadow-violet-500/25 hover:shadow-violet-500/40 transition-all hover:-translate-y-1"
             >
               <span className="material-icons">extension</span>
@@ -500,7 +500,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link
-              href="/download-extension"
+              href="https://github.com/TruthLens-Project/TruthLens-Extention"
               className="btn-cta px-8 py-4 rounded-xl font-medium text-center flex items-center justify-center gap-2 text-lg shadow-lg shadow-violet-500/25 hover:shadow-violet-500/40 transition-all hover:-translate-y-1"
             >
               <span className="material-icons">extension</span>
